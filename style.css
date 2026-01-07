@@ -1,0 +1,31 @@
+* {
+    padding: 0;
+    margin: 0;
+    /* border: 1px solid black */
+}
+
+.grids {
+    display: flex;
+    width: 400px;
+    height: 400px;
+    margin: auto;
+    justify-content: center;
+    align-content: center;
+}
+
+.grid-column {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.grid-row {
+    flex: 1;
+    display: flex;
+    background-color: gray;
+}
+
+header {
+    display: flex;
+    justify-content: center;
+}
